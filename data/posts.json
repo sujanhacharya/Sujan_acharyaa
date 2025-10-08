@@ -1,0 +1,14 @@
+[
+  {
+    "postId": 1759915585232,
+    "content": "Hello World!",
+    "author": "Sujan",
+    "tags": [
+      "intro",
+      "firstpost"
+    ],
+    "createdAt": "2025-10-08T09:26:25.232Z",
+    "likes": 0,
+    "status": "published"
+  }
+]
